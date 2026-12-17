@@ -16,7 +16,7 @@ author: "Atmospheric Science Data Center (ASDC)"
 
 #### - [Download TEMPO data as <strong>CSV</strong> files](../TEMPO/how_to_download_TEMPO_data_as_CSV.ipynb)
 
-#### - [Use <strong>virtual datasets</strong> in the cloud via `earthaccess` - to work with TEMPO Level-3 data [external]](https://earthaccess.readthedocs.io/en/latest/tutorials/virtual_dataset_tutorial_with_TEMPO_Level3/)
+#### - [Use <strong>virtual datasets</strong> in the cloud via `earthaccess` - to work with TEMPO Level-3 data [external]](https://earthaccess.readthedocs.io/en/stable/user/tutorials/virtual_dataset_tutorial_with_TEMPO_Level3/)
 
 #### - [Use <strong>virtual Zarr (Icechunk) stores</strong> with `xarray` - to work with TEMPO Level-3 data (experimental, requires AWS us-west-2) [external]](https://tempo.virtualzarr.cloud/examples/quickstart-asdc/)
 
