@@ -13,9 +13,14 @@ website:
   site-url: "https://nasa.github.io/ASDC_Data_and_User_Services/" 
   repo-url: https://github.com/nasa/ASDC_Data_and_User_Services
   repo-actions: [source, issue]
-  # Pages marked `draft: true` (e.g., via additional_drafts/_metadata.yml) keep their URL
-  # and show a draft banner, but are left out of navigation, search, and the sitemap.
+  # Draft pages keep their URL and show a draft banner, but are left out of navigation,
+  # search, and the sitemap. A page is a draft if it is listed under `drafts` below or
+  # sits in a directory whose _metadata.yml sets `draft: true` (e.g., additional_drafts/).
   draft-mode: unlinked
+  drafts:
+    - MAIA/MAIA_SM_TOTAL_and_SPECIATED_TUTORIAL.ipynb
+    - MAIA/MAIA_SPECIATED_PM_ONLY.ipynb
+    - MAIA/MAIA_net2cog_RSIG.ipynb
   
   page-footer:
     right: "This page is built with ❤️ and [Quarto](https://quarto.org/)."
@@ -80,6 +85,8 @@ website:
               href: DSCOVR/how_to_compare_TEMPO_with_DSCOVR_and_AERONET_uvai.ipynb
             - text: Visualize UV Aerosol Index from EPIC
               href: DSCOVR/how_to_visualize_DSCOVR-UVAI.ipynb
+            - text: Convert EPIC Level-2 VESDR HDF5 granules to CF-compliant NetCDF
+              href: DSCOVR/how_to_convert_DSCOVR_EPIC_VESDR_granules_to_NetCDF.ipynb
         - section: "<strong>MAIA</strong> (Multi-Angle Imager for Aerosols)"
           href: MAIA/index.qmd
           contents:
@@ -146,6 +153,8 @@ website:
               href: TEMPO/how_to_examine_TEMPO_data_using_harmony-py.ipynb
             - text: Download TEMPO data as CSV files
               href: TEMPO/how_to_download_TEMPO_data_as_CSV.ipynb
+            - text: Subset TEMPO Level-1 radiance data using `harmony-py`
+              href: TEMPO/how_to_subset_TEMPO_Level_1_data.ipynb
             - text: Work with TEMPO Level-3 data as a virtual dataset in the cloud, using `earthaccess` [external]
               href: https://earthaccess.readthedocs.io/en/stable/user/tutorials/virtual_dataset_tutorial_with_TEMPO_Level3/
             - text: Work with TEMPO Level-3 data as virtual Zarr (Icechunk) stores, using `xarray` (experimental, requires AWS us-west-2) [external]
@@ -154,12 +163,20 @@ website:
               href: https://www.opendap.org/access-near-real-time-air-quality-data-from-nasas-tempo-mission/
           - section: "Tutorials"
             contents:
-            - text: Working with TEMPO observations of the Madre wildfire, via `Harmony-py` (from TEMPO trainings)
-              href: TEMPO/TEMPO_training_August2025.ipynb
-            - text: Working with TEMPO data through ArcGIS Image Services programmatically (from TEMPO trainings)
-              href: TEMPO/Utilizing_TEMPO_ArcGIS_Image_Services_ARSET_Training.ipynb
             - text: Using the Remote Sensing Information Gateway (RSIG) to access and analyze TEMPO data (HAQAST meeting)
               href: TEMPO/tempo_geoxo_meeting_haqast.ipynb
+          - section: "Past trainings"
+            contents:
+            - text: Working with TEMPO observations of the Madre wildfire, via `Harmony-py` (2025 ARSET in-person training)
+              href: TEMPO/TEMPO_training_August2025.ipynb
+            - text: Working with TEMPO data through ArcGIS Image Services programmatically (2025 ARSET in-person training)
+              href: TEMPO/Utilizing_TEMPO_ArcGIS_Image_Services_ARSET_Training.ipynb
+            - text: "Use case: surface air quality estimation (2025 ARSET in-person training)"
+              href: TEMPO/past_training_tutorials/D2P5_exercise_surface_level_AQ_complete.ipynb
+            - text: "Use case: ozone exceedance and tracking precursors with TEMPO (2025 ARSET in-person training)"
+              href: TEMPO/past_training_tutorials/D2P6_exercise_ozone_precursors_complete.ipynb
+            - text: TEMPO programmatic data access with Python (AAPCA virtual training, May 2026)
+              href: TEMPO/past_training_tutorials/2026May-AAPCA_TEMPO_training_complete.ipynb
         - section: "<strong>TOLNet</strong> (Tropospheric Ozone Lidar Network)"
           href: TOLNet/index.qmd
           contents:
